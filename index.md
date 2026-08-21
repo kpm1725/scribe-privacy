@@ -1,6 +1,6 @@
 <h1>SCRIBE — PRIVACY POLICY</h1> 
 
-<h3>Last updated: July 26, 2026</h3> 
+<h3>Last updated: August 21, 2026</h3> 
 
 <b>1. Introduction</b>
 
@@ -16,11 +16,10 @@ When you sign in with Google, we receive your name, email address, and profile p
 Your Content:<br>
 We store the manuscripts, screenplays, characters, scenes, locations, plot beats, notes, and coverage reports you create within the app. This content is associated with your account and stored securely on our servers.
 
-Usage Data:<br>
-We collect basic usage information including which features you use and when, solely to operate and improve the app. We do not sell this data.
+If you import a document, we extract its text and store that. The uploaded file itself is not retained.
 
 Payment Information:<br>
-Payments are processed by Stripe, a third-party payment processor. We do not store your credit card number or payment details. We only receive a confirmation that a transaction was completed. For more information, see Stripe's privacy policy at stripe.com/privacy.
+Purchases and subscriptions are processed by Google Play Billing. We use RevenueCat to verify purchases and apply them to your account; RevenueCat receives your Scribe account identifier and details of the purchase. We never receive or store your card number or payment details — only confirmation that a transaction completed. See Google's privacy policy at policies.google.com/privacy and RevenueCat's at revenuecat.com/privacy.
 
 <b>3. How We Use Your Information</b>
 
@@ -48,13 +47,20 @@ We do not sell your personal information. We share data only with the following 
 
 Google — for sign-in authentication <br>
 Anthropic — for AI manuscript processing <br>
-Stripe — for payment processing <br>
+Google Play Billing — for processing purchases and subscriptions <br>
+RevenueCat — for verifying purchases and applying them to your account <br>
 Railway — for server hosting <br>
 MongoDB Atlas — for database storage <br>
 
 <b>7. Data Retention</b>
 
-We retain your account and project data for as long as your account is active. If you wish to delete your account and all associated data, contact us at the email address below and we will process your request within 30 days.
+We retain your account and project data for as long as your account is active.
+
+You can delete your account at any time from within the app: open your Library and choose <b>Delete account</b>. This is immediate and permanent — it removes your account, every project and its manuscript and screenplay text, characters, scenes, locations, plot beats, notes, coverage reports, and the purchase records we hold.
+
+If you cannot open the app, email us at the address below from the address associated with your account and we will delete it for you within 30 days.
+
+Deleting your Scribe account does not cancel an active subscription. Manage subscriptions in the Google Play Store.
 
 <b>8. Your Rights</b>
 
