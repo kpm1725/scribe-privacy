@@ -172,7 +172,7 @@ Scribe after a change means you accept the updated Terms.
 
 ## 15. Governing law
 
-These Terms are governed by the laws of the State of [STATE], United States,
+These Terms are governed by the laws of the State of Louisiana, United States,
 without regard to its conflict of laws rules, and the courts located there will
 have jurisdiction, except where the law where you live gives you the right to
 bring a claim locally.
